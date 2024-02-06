@@ -1,6 +1,7 @@
 Class participants:
 
 * rebecca!! 💬
+* Rabia[Home Page ](https://fmundergrad.hunter.cuny.edu/~afzalr/index.html)
 * Shogufa
 * Destiney
 * Hannah
@@ -15,5 +16,5 @@ Class participants:
 * Marcus
 * Itunnu
 * Samantha
-* Rabia
+
 
