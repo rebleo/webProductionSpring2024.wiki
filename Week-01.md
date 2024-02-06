@@ -16,7 +16,9 @@
 * Diandian -- [Assignment_1](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_1.html)
 * Esther Omolola -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_1.html)
 * Marcus Perez -- [Assignment_1](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_1.html)
-* Shogufa Alpar -- [Assignment_1](https:///Users/salpar/Desktop/untitled%20folder/Assignment_1.html)
+* Shogufa Alpar -- 
+  * [Assignment_1 Bush FAKE](https:///Users/salpar/Desktop/untitled%20folder/Assignment_1.html)
+  * put the new one here
 * Rabia -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/Assignment1.html)
 * Michelle -- [Assignment1](file:///Users/michellefernandez/Desktop/WEB%20PRO%201/assignment1.html)
 ***
