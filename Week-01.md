@@ -17,6 +17,6 @@
 * Esther Omolola -- [Assignment 1](file:///Users/eoomololaa/Desktop/web%20development%20/Assignment_1.html)
 * Marcus Perez -- [Assignment_1](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_1.html)
 * Shogufa Alpar -- [Assignment_1](https:///Users/salpar/Desktop/untitled%20folder/Assignment_1.html)
-* Rabia -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~afzalr/index.html)
+* Rabia -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~afzalr/Assignment1.html)
 * Michelle -- [Assignment1](file:///Users/michellefernandez/Desktop/WEB%20PRO%201/assignment1.html)
 ***
