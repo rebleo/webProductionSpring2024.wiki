@@ -8,3 +8,20 @@
 
 
 ##### [Assignment 2](https://github.com/rebleo/webProductionSpring2024/tree/master/week02#assignment-22)
+
+* rebecca!! 💬
+* Shogufa
+* Destiney
+* Hannah
+* Britney
+* Michelle
+* Dalvy
+* Isabell
+* Zhuoqun
+* Diandian
+* Marcos
+* Esther
+* Marcus
+* Itunnu
+* Samantha
+
