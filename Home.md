@@ -1,7 +1,7 @@
 Class participants:
 
 * rebecca!! 💬
-* Rabia [Home Page ](https://fmundergrad.hunter.cuny.edu/~afzalr/index.html) 🦢
+* Rabia [Home Page ](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/index.html) 🦢
 * Shogufa
 * Destiney
 * Hannah
