@@ -12,4 +12,4 @@
 * Diandian -- [Assignment_1](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_1.html)
 * Esther Omolola -- [Assignment 1](file:///Users/eoomololaa/Desktop/web%20development%20/Assignment_1.html)
 * Marcus Perez -- [Assignment_1](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_1.html)
-* Shogufa Alpar 
+* Shogufa Alpar -- 
