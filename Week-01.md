@@ -18,6 +18,6 @@
   * [Assignment_1 Bush FAKE](https:///Users/salpar/Desktop/untitled%20folder/Assignment_1.html)
   * put the new one here
 * Rabia -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/Assignment1.html)
-  * issues with server- [link to screenshot of assignment  1](https://drive.google.com/drive/folders/1Dp-vN0S3EFNkHjGb5tYYIMDVXyFoCWjo?usp=drive_link)
+  * issues with server- [link to screenshots of assignment  1](https://drive.google.com/drive/folders/1Dp-vN0S3EFNkHjGb5tYYIMDVXyFoCWjo?usp=drive_link)
 * Michelle -- [Assignment1](file:///Users/michellefernandez/Desktop/WEB%20PRO%201/assignment1.html)
 ***
