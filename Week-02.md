@@ -20,7 +20,7 @@ apsldijfasl;
 * Dalvy
 * Isabell
 * Zhuoqun
-* Diandian
+* Diandian [Assignment_2](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_2.html) 🍑
 * Marcos
 * Esther
 * Marcus
