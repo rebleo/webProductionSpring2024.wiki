@@ -4,7 +4,7 @@ Class participants:
 * Rabia [Home Page ](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/index.html) 🦢
   * issues with server- [screenshots of HomePage](https://drive.google.com/drive/folders/10HOE_FlIjIU-0N3yg31OmhKIHwFsqbdn?usp=sharing)
 * Shogufa
-* Destiney
+* Destiney [Home Page](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/index.html)
 * Hannah
 * Britney
 * Michelle
