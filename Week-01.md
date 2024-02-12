@@ -19,6 +19,7 @@
   * put the new one here
 * Rabia -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/Assignment1.html)
   * issues with server- [screenshots of Assignment 1 ](https://drive.google.com/drive/folders/1Dp-vN0S3EFNkHjGb5tYYIMDVXyFoCWjo?usp=drive_link)
+* Destiney -- [Assignment 1] (https://fmundergrad.hunter.cuny.edu/~blaked/medp285/assignment_1.html)
 * Michelle -- [Assignment1](file:///Users/michellefernandez/Desktop/WEB%20PRO%201/assignment1.html)
 ***
-* Destiney -- [Assignment 1] (https://fmundergrad.hunter.cuny.edu/~blaked/medp285/assignment_1.html)
+
