@@ -12,7 +12,8 @@
 apsldijfasl;
 * rebecca!! 💬
 * Shogufa
-* Destiney
+* Destiney [Assignment 2](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/assignment_2.html)
+* Hannah
 * Rabia 
 * Hannah
 * Britney
