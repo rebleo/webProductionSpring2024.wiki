@@ -1,7 +1,6 @@
 ##### Tuesday February 13th
 * Look at Assignment 02
 * Answer technical questions
-* How to upload w/ Cyber Duck
 * CSS
 
 
