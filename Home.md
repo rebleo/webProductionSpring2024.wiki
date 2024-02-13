@@ -2,7 +2,7 @@ Class participants:
 
 * rebecca!! 💬
 * Rabia [Home Page ](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/index.html) 🦢
-  * issues with server- [screenshots of HomePage](https://drive.google.com/drive/folders/10HOE_FlIjIU-0N3yg31OmhKIHwFsqbdn?usp=sharing)
+  * issues with server- [screenshots of HomePage](https://drive.google.com/file/d/1tpn-CJ00L-0W_R1-2k_CVJkb1yvOGr8D/view?usp=drive_link)
   *[Updated screenshot of HomePage](https://drive.google.com/file/d/1BSxFhJuBiZLv5DeYGPX-knswq07pD8jY/view?usp=drive_link)
 * Shogufa
 * Destiney [Home Page](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/index.html)
