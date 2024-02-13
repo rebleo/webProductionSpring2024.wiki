@@ -25,7 +25,7 @@ apsldijfasl;
 * Diandian [Assignment_2](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_2.html) 🍑
 * Marcos
 * Esther [Assignment 2](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_2.html)
-* Marcus
-* Itunnu
+* Marcus. [Assignment 2](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_2.html)
+* Itunnu 
 * Samantha
 
