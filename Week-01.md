@@ -21,6 +21,6 @@
   * issues with server- [screenshots of Assignment 1 ](https://drive.google.com/drive/folders/1Dp-vN0S3EFNkHjGb5tYYIMDVXyFoCWjo?usp=drive_link)
 * Destiney -- https://fmundergrad.hunter.cuny.edu/~blaked/medp285/assignment_1.html
 * Michelle -- [Assignment1](file:///Users/michellefernandez/Desktop/WEB%20PRO%201/assignment1.html)
-* Dalvy -- [Assignment 1] (https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_1/Assignment_1.html)
+* Dalvy -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_1/Assignment_1.html)
 ***
 
