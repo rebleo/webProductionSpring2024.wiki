@@ -1,7 +1,8 @@
 ##### Tuesday February 13th
 * Look at Assignment 02
 * Answer technical questions
-* CSS
+* HTML Box Model
+* CSS - with an external style sheet
 
 
 ##### [Assignment 3]
