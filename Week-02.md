@@ -21,7 +21,7 @@ apsldijfasl;
 * Michelle
 * Dalvy [Assignment 2](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_2/Assignment_2.html)
 * Isabell
-* Zhuoqun
+* Zhuoqun [Assignment 2](https://drive.google.com/file/d/1eubZZ729o2gOjKgyt8VHCilGsTp4ZBGr/view?usp=sharing) 😑
 * Diandian [Assignment_2](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_2.html) 🍑
 * Marcos
 * Esther [Assignment 2](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_2.html)
