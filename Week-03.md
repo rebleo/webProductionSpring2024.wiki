@@ -8,7 +8,7 @@
 ##### [Assignment 3]
 
 * Shogufa
-* Destiney 
+* Destiney  [Assignment 3](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week3/)
 * Hannah
 * Rabia- 
 * Hannah
