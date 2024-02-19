@@ -17,7 +17,7 @@
 * Dalvy 
 * Isabell
 * Zhuoqun
-* Diandian 
+* Diandian [Assignment 3](http://fmundergrad.hunter.cuny.edu/~lind/medp285/week3/Assignment_3.html) 🍑
 * Marcos
 * Esther
 * Marcus
