@@ -17,7 +17,8 @@
 * Michelle
 * Dalvy [Assignment 3](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_3/Assignment_3.html)
 * Isabell
-* Zhuoqun
+* Zhuoqun [Assignment 3 showcase](https://drive.google.com/file/d/1V7JnsQkX7Tr4Zoqdwz1cfRq7Urc-5F3d/view?usp=share_link)
+          *[Assignment 3 code](https://drive.google.com/drive/folders/1HwRSbpzsaVvv_0lb6vunUWsTQ6D7W5UY?usp=share_link)
 * Diandian [Assignment 3](http://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_3.html) 🍑
 * Marcos
 * Esther [Assignment 3](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_3.html)
