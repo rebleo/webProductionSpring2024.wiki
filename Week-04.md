@@ -4,9 +4,6 @@
 * Review HTML + CSS
 
 #### Assignment 4 - Ways of Seeing Response AND Course website
-*
-Class participants:
-
 * rebecca!! 💬
 * Rabia 
 * Shogufa
