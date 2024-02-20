@@ -15,7 +15,7 @@ Class participants:
 * Diandian [Home Page](https://fmundergrad.hunter.cuny.edu/~lind/medp285/homepage.html)🍑
 * Marcos
 * Esther [Homepage](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Homepage.html)
-* Marcus
+* Marcus [Homepage](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/index.html)
 * Itunnu
 * Samantha
 
