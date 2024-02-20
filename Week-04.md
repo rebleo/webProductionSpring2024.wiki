@@ -1,7 +1,7 @@
 ##### Tuesday February 20th
 * Discuss Assignment 3
-* Relative linking HMTL 
-* Review HTML + CSS
+* Relative linking w/ HMTL 
+* More CSS
 
 #### Assignment 4 - Lev Manovich Response sites
 * rebecca!! 💬
