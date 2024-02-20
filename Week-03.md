@@ -20,7 +20,7 @@
 * Zhuoqun
 * Diandian [Assignment 3](http://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_3.html) 🍑
 * Marcos
-* Esther
+* Esther [Assignment 3](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_3.html)
 * Marcus [Assignment 3](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_3.html)
 * Itunnu
 * Samantha
