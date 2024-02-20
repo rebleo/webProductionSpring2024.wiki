@@ -1,6 +1,6 @@
 ##### Tuesday February 20th
 * Discuss Assignment 3
-* Review SFTP + the class wiki
+* Relative linking HMTL 
 * Review HTML + CSS
 
 #### Assignment 4 - Lev Manovich Response sites
