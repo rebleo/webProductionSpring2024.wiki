@@ -14,7 +14,7 @@
 * Hannah
 * Britney
 * Michelle
-* Dalvy 
+* Dalvy [Assignment 3](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_3/Assignment_3.html)
 * Isabell
 * Zhuoqun
 * Diandian [Assignment 3](http://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_3.html) 🍑
