@@ -11,7 +11,7 @@
 * Destiney  [Assignment 3](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week3/)
 * Hannah
 * Rabia- [Assignment 3- screen recording ](https://drive.google.com/file/d/194aQUZLZs8C82TLgfW1rqHcG6gB_dbod/view?usp=drive_link) 
-          * [Assignment 3] (https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/Assignment3.html) 🦢
+          * [Assignment 3-Link](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/Assignment3.html)  🦢
 * Hannah
 * Britney
 * Michelle
