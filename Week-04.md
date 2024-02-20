@@ -3,7 +3,7 @@
 * Review SFTP + the class wiki
 * Review HTML + CSS
 
-#### Assignment 4 - Ways of Seeing Response AND Course website
+#### Assignment 4 - Lev Manovich Response sites
 * rebecca!! 💬
 * Rabia 
 * Shogufa
