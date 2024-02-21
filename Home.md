@@ -17,6 +17,6 @@ Class participants:
 * Esther [Homepage](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Homepage.html)
 * Marcus [Homepage](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/index.html)
 * Itunnu
-* Samantha
+* Samantha [Homepage](https://fmundergrad.hunter.cuny.edu/~stokess/medp150/index.html)
 
 
