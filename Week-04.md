@@ -7,7 +7,7 @@
 * rebecca!! 💬
 * Rabia 
 * Shogufa
-* Destiney [Assignment 4 ** looks weird on safari] (https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week4/)
+* Destiney [Assignment 4 ** looks weird on safari](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week4/)
 * Hannah
 * Britney
 * Michelle
