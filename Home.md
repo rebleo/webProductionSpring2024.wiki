@@ -7,7 +7,7 @@ Class participants:
 * Hannah
 * Britney
 * Michelle
-* Dalvy [Assignment 3](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Home/Home.html)
+* Dalvy [Homepage](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Home/Home.html)
 * Isabell
 * Zhuoqun
 * Diandian [Home Page](https://fmundergrad.hunter.cuny.edu/~lind/medp285/homepage.html)🍑
