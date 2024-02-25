@@ -11,7 +11,7 @@
 * Hannah
 * Britney
 * Michelle
-* Dalvy
+* Dalvy [Assignment 3](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_4/Assignment_4.html)
 * Bryan
 * Briana
 * Isabell
