@@ -16,7 +16,7 @@
 * Briana
 * Isabell
 * Zhuoqun
-* Diandian 
+* Diandian [Assignment 4](http://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_4.html) 🍑
 * Marcos
 * Esther 
 * Marcus 
