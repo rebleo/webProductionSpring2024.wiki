@@ -21,7 +21,7 @@
           *[Assignment 3 code](https://drive.google.com/drive/folders/1HwRSbpzsaVvv_0lb6vunUWsTQ6D7W5UY?usp=share_link)
 * Diandian [Assignment 3](http://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_3.html) 🍑
 * Marcos
-* Esther 
+* Esther [Assignment 3](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_3.html)
 * Marcus [Assignment 3](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_3.html)
 * Itunnu
 * Samantha [Assignment 3](https://fmundergrad.hunter.cuny.edu/~stokess/medp150/index.html)
