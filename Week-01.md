@@ -16,7 +16,7 @@
 * Marcus Perez -- [Assignment_1](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_1.html)
 * Shogufa Alpar -- 
   * [Assignment_1 Bush FAKE](https:///Users/salpar/Desktop/untitled%20folder/Assignment_1.html)
-  * put the new one here
+  * put the new one here[New Page Assignment 1](https://fishy-night-hardboard.glitch.me/Assignment01.html)
 * Rabia -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/Assignment1.html)
   * issues with server- [screenshots of Assignment 1 ](https://drive.google.com/drive/folders/1Dp-vN0S3EFNkHjGb5tYYIMDVXyFoCWjo?usp=drive_link)
 * Destiney -- https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week1/
