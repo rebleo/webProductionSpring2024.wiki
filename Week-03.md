@@ -7,7 +7,7 @@
 
 ##### [Assignment 3]
 
-* Shogufa
+* Shogufa [Assignment 3](https://fishy-night-hardboard.glitch.me/Assignment03.html)
 * Destiney  [Assignment 3](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week3/)
 * Hannah
 * Rabia- [Assignment 3- screen recording ](https://drive.google.com/file/d/194aQUZLZs8C82TLgfW1rqHcG6gB_dbod/view?usp=drive_link) 
