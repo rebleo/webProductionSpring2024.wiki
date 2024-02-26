@@ -1,8 +1,8 @@
-[Home Page](https://fishy-night-hardboard.glitch.me/index.html)Class participants:
+Class participants:
 
 * rebecca!! 💬
 * Rabia [Home Page ](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/index.html) 🦢
-* Shogufa
+* Shogufa [Home Page](https://fishy-night-hardboard.glitch.me/index.html)
 * Destiney [Home Page](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/index.html)
 * Hannah
 * Britney
