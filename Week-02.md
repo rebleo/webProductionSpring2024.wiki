@@ -11,7 +11,7 @@
 ##### [Assignment 2](https://github.com/rebleo/webProductionSpring2024/tree/master/week02#assignment-22)
 apsldijfasl;
 * rebecca!! 💬
-* Shogufa
+* Shogufa [Assignment 2](https://fishy-night-hardboard.glitch.me/Assignment02.html)
 * Destiney [Assignment 2](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week2/)
 * Hannah
 * Rabia- [Assignment 2](https://drive.google.com/drive/folders/1muXP2NUVVBGkC9EPR-CZs03i5S945xlw?usp=drive_link)
