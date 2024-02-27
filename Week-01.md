@@ -11,7 +11,7 @@
 
 ##### [Assignment 1](https://github.com/rebleo/webProductionSpring2024/tree/master/week01#assignment-1) - Getting Started w/ HTML + CSS
 
-*Hannah-- ([Assignment 1](https://fmundergrad.hunter.cuny.edu/~chackoh/Medp285/week-01/Assignment_1.html#))
+
 * Diandian -- [Assignment_1](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_1.html)
 * Esther Omolola -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_1.html)
 * Marcus Perez -- [Assignment_1](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_1.html)
@@ -24,6 +24,7 @@
 * Michelle -- [Assignment1](file:///Users/michellefernandez/Desktop/WEB%20PRO%201/assignment1.html)
 * Dalvy -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_1/Assignment_1.html)
 * Britney -- [Screenshots of Assignment 1](https://drive.google.com/drive/folders/1jOPcsSg2gub8n9FgpFrF_0qXRrQy_oOW?usp=drive_link)
+* Hannah-- ([Assignment 1](https://fmundergrad.hunter.cuny.edu/~chackoh/Medp285/week-01/Assignment_1.html#))
 
 ***
 
