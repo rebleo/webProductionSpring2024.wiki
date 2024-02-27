@@ -17,7 +17,7 @@ apsldijfasl;
 * Rabia- [Assignment 2](https://drive.google.com/drive/folders/1muXP2NUVVBGkC9EPR-CZs03i5S945xlw?usp=drive_link)
          * [Assignment 2-Screen Recording](https://drive.google.com/file/d/1du2lJw7ueMpYHsPaAiwAgiKvkTBalQxH/view?usp=drive_link)* 🦢
 * Hannah
-* Britney [Assignment 2](https://drive.google.com/drive/folders/1uhMPQjkM9HE9ks42wxDARvlrZgeHBlEu?usp=drive_link)
+* Britney [Screenshots of Assignment 2](https://drive.google.com/drive/folders/1uhMPQjkM9HE9ks42wxDARvlrZgeHBlEu?usp=drive_link)
 * Michelle
 * Dalvy [Assignment 2](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_2/Assignment_2.html)
 * Isabell
