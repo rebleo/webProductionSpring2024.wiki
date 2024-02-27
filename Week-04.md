@@ -7,7 +7,7 @@
 * rebecca!! 💬
 * Rabia  [Assignment 4](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/Assignment4.html) 🦢
 * Shogufa
-* Destiney [Assignment 4 ** looks better on Chrome](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week4/)
+* Destiney [Assignment 4](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week4/)
 * Hannah
 * Britney [Screenshots of Assignment 4](https://drive.google.com/drive/folders/1x2tWWYLICUel_Y7nF7c7C97Z0Uu9pCpv?usp=drive_link)
 * Michelle
