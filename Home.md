@@ -5,7 +5,7 @@ Class participants:
 * Shogufa [Home Page](https://fishy-night-hardboard.glitch.me/index.html)
 * Destiney [Home Page](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/index.html)
 * Hannah
-* Britney
+* Britney [Screenshots of Home Page](https://drive.google.com/drive/folders/1x2tWWYLICUel_Y7nF7c7C97Z0Uu9pCpv?usp=drive_link)
 * Michelle
 * Dalvy [Homepage](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Home/Home.html)
 * Isabell
