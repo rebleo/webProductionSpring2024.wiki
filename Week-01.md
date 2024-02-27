@@ -22,5 +22,9 @@
 * Destiney -- https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week1/
 * Michelle -- [Assignment1](file:///Users/michellefernandez/Desktop/WEB%20PRO%201/assignment1.html)
 * Dalvy -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_1/Assignment_1.html)
+* Britney -- [Screenshots of Assignment 1] 
+<img width="1440" alt="Screenshot 2024-02-27 at 4 19 41 PM" src="https://github.com/rebleo/webProductionSpring2024/assets/160676554/29549aca-6700-4301-8ab0-0ab319dc7d3d">
+
+
 ***
 
