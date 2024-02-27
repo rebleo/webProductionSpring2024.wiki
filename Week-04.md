@@ -9,7 +9,7 @@
 * Shogufa
 * Destiney [Assignment 4 ** looks better on Chrome](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week4/)
 * Hannah
-* Britney
+* Britney [Screenshots of Assignment 4](https://drive.google.com/drive/folders/1x2tWWYLICUel_Y7nF7c7C97Z0Uu9pCpv?usp=drive_link)
 * Michelle
 * Dalvy [Assignment 4](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_4/Assignment_4.html)
 * Bryan
