@@ -14,4 +14,4 @@
 * Esther 
 * Marcus 
 * Itunnu
-* Samantha
+* Samantha [Assignment 5](https://fmundergrad.hunter.cuny.edu/~stokess/medp150/index.html)
