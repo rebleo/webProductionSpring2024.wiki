@@ -9,7 +9,7 @@ Class participants:
 * Michelle
 * Dalvy [Homepage](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Home/Home.html)
 * Isabell
-* Zhuoqun
+* Zhuoqun[Homepage](https://spiced-indecisive-morning.glitch.me)
 * Diandian [Home Page](https://fmundergrad.hunter.cuny.edu/~lind/medp285/homepage.html)🍑
 * Marcos
 * Esther [Homepage](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Homepage.html)
