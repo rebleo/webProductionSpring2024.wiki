@@ -9,6 +9,7 @@ Class participants:
   * [Britney's LIVE Glitch site xo xo rebecca](https://britney-davila-webprogramming.glitch.me/)
 * Michelle
 * Dalvy [Homepage](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Home/Home.html)
+* Bryan
 * Isabell
 * Zhuoqun[Homepage](https://spiced-indecisive-morning.glitch.me)
 * Diandian [Home Page](https://fmundergrad.hunter.cuny.edu/~lind/medp285/homepage.html)🍑
