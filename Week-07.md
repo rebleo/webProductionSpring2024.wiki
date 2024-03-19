@@ -1,5 +1,8 @@
 #### Tuesday March 19
 ##### passcode for last week's recording -  nK?=s8?s
 * Itunnu & Rabia--Nasty Nets
-*
-*
+* Britney & Shogufa
+* Desitny * Sam
+* Esther + Michelle
+* Bryan + Dalvy
+* Dian + Zhouqun
