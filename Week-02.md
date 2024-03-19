@@ -25,7 +25,7 @@ apsldijfasl;
 * Marcos
 * Esther [Assignment 2](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_2.html)
 * Marcus. [Assignment 2](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_2.html)
-* Itunnu [Assignment 2](https://drive.google.com/drive/folders/1rSW6RHekhcZZDELmAkM77tJ2a__k_hxV?usp=drive_link)
+* Itunnu [Assignment 2 ss](https://drive.google.com/drive/folders/1rSW6RHekhcZZDELmAkM77tJ2a__k_hxV?usp=drive_link)
 * Samantha
 * Bryan [Assignment 2](https://bryani117.github.io/rookie-website-2.0/Assignment%202.html)
 
