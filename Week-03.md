@@ -24,3 +24,4 @@
 * Marcus [Assignment 3](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_3.html)
 * Itunnu
 * Samantha [Assignment 3](https://fmundergrad.hunter.cuny.edu/~stokess/medp150/index.html)
+* Bryan [Assignment 3](https://bryani117.github.io/rookie-website-2.0/Assignment%203.html)
