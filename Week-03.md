@@ -22,6 +22,6 @@
 * Marcos
 * Esther [Assignment 3](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_3.html)
 * Marcus [Assignment 3](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_3.html)
-* Itunnu
+* Itunnu [Assignment 3 ss](https://drive.google.com/drive/folders/1g8rQ7Se7sJ_gTgPRBW-1IFdTnPKgReDz?usp=drive_link)
 * Samantha [Assignment 3](https://fmundergrad.hunter.cuny.edu/~stokess/medp150/index.html)
 * Bryan [Assignment 3](https://bryani117.github.io/rookie-website-2.0/Assignment%203.html)
