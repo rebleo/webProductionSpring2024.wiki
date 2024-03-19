@@ -5,4 +5,4 @@
 * Desitny * Sam
 * Esther & Michelle: Bodies Incorporated https://anthology.rhizome.org/bodies-incorporated 
 * Bryan + Dalvy -- Starry night
-* Dian + Zhouqun ten easy pieces
+* Dian + Zhouqun --ten easy pieces
