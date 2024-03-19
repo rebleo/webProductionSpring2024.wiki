@@ -20,5 +20,5 @@
 * Marcos
 * Esther [Assignment 4](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_4.html)
 * Marcus [Assignment 4](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_4.html)
-* Itunnu
+* Itunnu [Assignment 4 ss](https://drive.google.com/drive/folders/1S4o0G7zgghKAaaQ87fZv09e9lUvUH7lP?usp=drive_link)
 * Samantha
