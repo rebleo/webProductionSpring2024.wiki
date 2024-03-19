@@ -27,4 +27,5 @@ apsldijfasl;
 * Marcus. [Assignment 2](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_2.html)
 * Itunnu 
 * Samantha
+* Bryan [Assignment 2](https://bryani117.github.io/rookie-website-2.0/Assignment%202.html)
 
