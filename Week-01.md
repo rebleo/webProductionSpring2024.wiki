@@ -26,4 +26,4 @@
 * Britney -- [Screenshots of Assignment 1](https://drive.google.com/drive/folders/1jOPcsSg2gub8n9FgpFrF_0qXRrQy_oOW?usp=drive_link)
 * Hannah-- ([Assignment 1](https://fmundergrad.hunter.cuny.edu/~chackoh/Medp285/week-01/Assignment_1.html#))
 * Bryan -- [Assignment 1](https://bryani117.github.io/rookie-website-2.0/Assignment%201.html)
-* Itunnu -- [Assignment 1][screenshot of assignment01](https://drive.google.com/file/d/1PujIPCuIQgWrpKEOURx1H3nuuSL_cQI7/view?usp=drive_link)
+* Itunnu -- [Assignment 1][screenshot of assignment01](https://drive.google.com/drive/folders/1pKvZLiNS1aQb6QuNW7L-VEHfAHxr5u1-?usp=drive_link)
