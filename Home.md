@@ -8,7 +8,7 @@ Class participants:
 * Hannah - [here is hannah's home page xo xo rebecca](https://fmundergrad.hunter.cuny.edu/~chackoh/Medp285)
 * Britney - [Screenshots of Home Page](https://drive.google.com/drive/folders/1x2tWWYLICUel_Y7nF7c7C97Z0Uu9pCpv?usp=drive_link)
   * [Britney's LIVE Glitch site xo xo rebecca](https://britney-davila-webprogramming.glitch.me/)
-* Michelle [Home Page] (https://fmundergrad.hunter.cuny.edu/~fernandezm/New%20Folder%20With%20Items/index.html)
+* Michelle - [Home Page](https://fmundergrad.hunter.cuny.edu/~fernandezm/New%20Folder%20With%20Items/index.html)
 * Dalvy [Homepage](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Home/Home.html)
 * Bryan
 * Isabell
