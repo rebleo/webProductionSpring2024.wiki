@@ -3,7 +3,7 @@
 * Destiney [Assignment 5](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week5/index.html)
 * Hannah
 * Britney [Assignment 5](https://britney-davila-webprogramming.glitch.me/Assignment_5.html)
-* Michelle
+* Michelle - [Assignment 5](https://fmundergrad.hunter.cuny.edu/~fernandezm/New%20Folder%20With%20Items/assign%205.html)
 * Dalvy [Assignment 5](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_5/Assignment_5.html)
 * Bryan
 * Briana
