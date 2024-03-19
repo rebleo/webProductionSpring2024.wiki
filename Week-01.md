@@ -25,6 +25,7 @@
 * Dalvy -- [Assignment 1](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_1/Assignment_1.html)
 * Britney -- [Screenshots of Assignment 1](https://drive.google.com/drive/folders/1jOPcsSg2gub8n9FgpFrF_0qXRrQy_oOW?usp=drive_link)
 * Hannah-- ([Assignment 1](https://fmundergrad.hunter.cuny.edu/~chackoh/Medp285/week-01/Assignment_1.html#))
+* Bryan -- [Assignment 1](https://bryani117.github.io/rookie-website-2.0/Assignment%201.html)
 
 ***
 
