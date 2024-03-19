@@ -11,7 +11,6 @@ Class participants:
 * Michelle - [Home Page](https://fmundergrad.hunter.cuny.edu/~fernandezm/New%20Folder%20With%20Items/index.html)
 * Dalvy [Homepage](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Home/Home.html)
 * Bryan [Homepage](https://bryani117.github.io/rookie-website-2.0/index.html)
-* Isabell
 * Zhuoqun[Homepage](https://spiced-indecisive-morning.glitch.me)
 * Diandian [Home Page](https://fmundergrad.hunter.cuny.edu/~lind/medp285/homepage.html)🍑
 * Marcos
