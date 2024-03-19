@@ -5,5 +5,5 @@
 * Destiney & Sam -- The Revolving Internet
 * Esther & Michelle: Bodies Incorporated https://anthology.rhizome.org/bodies-incorporated 
 * Bryan + Dalvy -- Starry night
-* Dian + Zhouqun --ten easy pieces
+* Dian + Zhouqun --ten easy pieces(Dr.Corona Online)
 * Marcus - Sideways
