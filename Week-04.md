@@ -12,7 +12,7 @@
 * Britney [Assignment 4](https://britney-davila-webprogramming.glitch.me/Assignment_4.html)
 * Michelle - [Assignment 4](https://fmundergrad.hunter.cuny.edu/~fernandezm/New%20Folder%20With%20Items/assign%204.html)
 * Dalvy [Assignment 4](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_4/Assignment_4.html)
-* Bryan
+* Bryan [Assignment 4](https://bryani117.github.io/rookie-website-2.0/Assignment%204.html)
 * Briana
 * Isabell
 * Zhuoqun
