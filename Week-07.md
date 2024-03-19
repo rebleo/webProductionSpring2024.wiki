@@ -3,6 +3,6 @@
 * Itunnu & Rabia--Nasty Nets
 * Britney & Shogufa--LOVE
 * Desitny * Sam
-* Esther + Michelle Bodies Incorporated https://anthology.rhizome.org/bodies-incorporated 
+* Esther & Michelle: Bodies Incorporated https://anthology.rhizome.org/bodies-incorporated 
 * Bryan + Dalvy -- Starry night
 * Dian + Zhouqun
