@@ -13,7 +13,6 @@ Class participants:
 * Bryan [Homepage](https://bryani117.github.io/rookie-website-2.0/index.html)
 * Zhuoqun[Homepage](https://spiced-indecisive-morning.glitch.me)
 * Diandian [Home Page](https://fmundergrad.hunter.cuny.edu/~lind/medp285/homepage.html)🍑
-* Marcos
 * Esther [Homepage](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Homepage.html)
 * Marcus [Homepage](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/index.html)
 * Itunnu
