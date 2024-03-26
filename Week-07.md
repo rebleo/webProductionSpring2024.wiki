@@ -1,6 +1,6 @@
 #### Tuesday March 19
 ##### passcode for last week's recording -  nK?=s8?s
-1. Itunnu & Rabia--[NastyNets](https://anthology.rhizome.org/nasty-nets), [3/24- Zoom Meet Up], [Midterm Project](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/midtermproject_pg1.html) (https://drive.google.com/file/d/1PZc2a9KxurAwpmNTE7jpIXrvZIeRTtVx/view?usp=sharing)
+1. Itunnu & Rabia--[NastyNets](https://anthology.rhizome.org/nasty-nets), [3/24- Zoom Meet Up](https://drive.google.com/file/d/1PZc2a9KxurAwpmNTE7jpIXrvZIeRTtVx/view?usp=sharing), [Midterm Project](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/midtermproject_pg1.html) 
 2. Britney & Shogufa--LOVE
 3. Destiney & Sam -- [The Revolving Internet](https://anthology.rhizome.org/the-revolving-internet) [3/24 zoom](https://drive.google.com/file/d/1A1qhMKk-RxV0SKlj37EVet_e9dvtZdP9/view?usp=drive_link)
 4. Esther & Michelle: Bodies Incorporated https://anthology.rhizome.org/bodies-incorporated [Teamwork Pic](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/week7.jpg) [Slidedeck](https://fmundergrad.hunter.cuny.edu/~fernandezm/index.html)
