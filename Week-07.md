@@ -1,6 +1,6 @@
 #### Tuesday March 19
 ##### passcode for last week's recording -  nK?=s8?s
-7. Marcus - Sideways 
+7. Marcus - Sideways [Sideways Slides](https://fmundergrad.hunter.cuny.edu/~perezmw/Sideways/Slide1.html)
 3. Destiney & Sam -- [The Revolving Internet](https://anthology.rhizome.org/the-revolving-internet) [3/24 zoom](https://drive.google.com/file/d/1A1qhMKk-RxV0SKlj37EVet_e9dvtZdP9/view?usp=drive_link) [Slidedeck](https://fmundergrad.hunter.cuny.edu/~stokess/medp150/homepage.html)
 6. Dian + Zhouqun --ten easy pieces(Dr.Corona Online) [meeting pics](https://drive.google.com/drive/folders/18Sdn0KJfx9aMPGX_vG6kwHkDG29q77MO?usp=drive_link) [slidedeck](https://fmundergrad.hunter.cuny.edu/~lind/medp285/midterm.html)
 2. Britney & Shogufa--LOVE
