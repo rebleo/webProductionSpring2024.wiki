@@ -6,4 +6,4 @@
 4. Esther & Michelle: Bodies Incorporated https://anthology.rhizome.org/bodies-incorporated [Teamwork Pic](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/week7.jpg) [Slidedeck](https://fmundergrad.hunter.cuny.edu/~fernandezm/index.html)
 5. Bryan + Dalvy -- Starry night [Net page assignment](https://bryani117.github.io/rookie-website-slide-deck/index.html)
 6. Dian + Zhouqun --ten easy pieces(Dr.Corona Online) [meeting pics](https://drive.google.com/drive/folders/18Sdn0KJfx9aMPGX_vG6kwHkDG29q77MO?usp=drive_link) [slidedeck](https://fmundergrad.hunter.cuny.edu/~lind/medp285/midterm.html)
-7. Marcus - Sideways
+7. Marcus - Sideways [slidedeck] (https://fmundergrad.hunter.cuny.edu/~perezmw/Sideways/Slide1.html)
