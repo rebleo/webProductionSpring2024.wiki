@@ -6,7 +6,7 @@
 * Destiney 
 * Hannah
 * Britney 
-* Michelle - 
+* Michelle 
 * Dalvy 
 * Bryan 
 * Briana
