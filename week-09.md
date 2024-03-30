@@ -3,7 +3,7 @@
 #### Assignment - The Social Dilemma
 * Rabia  
 * Shogufa
-* Destiney [Week 8](fmundergrad.hunter.cuny.edu/~blaked/medp285/week8/index.html)
+* Destiney [Week 8](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week8/index.html)
 * Hannah
 * Britney 
 * Michelle 
