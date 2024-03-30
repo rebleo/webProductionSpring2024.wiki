@@ -9,7 +9,7 @@ Class participants:
 * Britney - [Screenshots of Home Page](https://drive.google.com/drive/folders/1x2tWWYLICUel_Y7nF7c7C97Z0Uu9pCpv?usp=drive_link)
   * [Britney's LIVE Glitch site xo xo rebecca](https://britney-davila-webprogramming.glitch.me/)
 * Michelle - [Home Page](https://fmundergrad.hunter.cuny.edu/~fernandezm/New%20Folder%20With%20Items/index.html)
-* Dalvy [Homepage](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Home/Home.html)
+* Dalvy [Homepage](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Home_/Home.html)
 * Bryan [Homepage](https://bryani117.github.io/rookie-website-2.0/index.html)
 * Zhuoqun[Homepage](https://spiced-indecisive-morning.glitch.me)
 * Diandian [Home Page](https://fmundergrad.hunter.cuny.edu/~lind/medp285/homepage.html)🍑
