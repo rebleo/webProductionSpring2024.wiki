@@ -3,14 +3,12 @@
 #### Assignment - The Social Dilemma
 * Rabia  
 * Shogufa
-* Destiney 
+* Destiney [Week 8](fmundergrad.hunter.cuny.edu/~blaked/medp285/week8.index.html)
 * Hannah
 * Britney 
 * Michelle 
 * Dalvy 
 * Bryan 
-* Briana
-* Isabell
 * Zhuoqun
 * Diandian 
 * Marcos
