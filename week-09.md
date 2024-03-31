@@ -7,7 +7,7 @@
 * Hannah
 * Britney 
 * Michelle 
-* Dalvy 
+* Dalvy [The Social Dilemma Assignment] (https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_8/Assignment_6.html)
 * Bryan 
 * Zhuoqun
 * Diandian 
