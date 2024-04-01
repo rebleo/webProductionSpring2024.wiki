@@ -9,7 +9,7 @@
 * Michelle 
 * Dalvy [The Social Dilemma Assignment](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_8/Assignment_6.html)
 * Bryan 
-* Zhuoqun
+* Zhuoqun [Social dilemma & reading](https://sparkling-nosy-shirt.glitch.me/week8/index.html)
 * Diandian [The social dilemma](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_8.html)
 * Marcos
 * Esther 
