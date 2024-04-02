@@ -4,7 +4,7 @@
 * Rabia  
 * Shogufa
 * Destiney [Week 8](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week8/index.html)
-* Britney 
+* Britney [The Social Dilemma](https://britney-davila-webprogramming.glitch.me/Assignment_6.html)
 * Michelle 
 * Dalvy [The Social Dilemma Assignment](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_8/Assignment_6.html)
 * Bryan 
