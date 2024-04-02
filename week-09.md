@@ -13,6 +13,6 @@
 * Diandian [The social dilemma](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_8.html)
 * Marcos
 * Esther [The Social Dilemma ](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_7.html)
-* Marcus 
+* Marcus [The Social Dilemma](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_7.html)
 * Itunnu 
 * Samantha
