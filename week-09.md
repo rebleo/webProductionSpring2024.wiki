@@ -12,5 +12,5 @@
 * Diandian [The social dilemma](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_8.html)
 * Esther [The Social Dilemma ](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_8.html)
 * Marcus [The Social Dilemma](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_7.html)
-* Itunnu [The Social Dilemm] (http://127.0.0.1:5501/Assignment06.html)
+* Itunnu [The Social DilemmA](http://127.0.0.1:5501/Assignment06.html)
 * Samantha
