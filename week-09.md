@@ -12,7 +12,7 @@
 * Zhuoqun [Social dilemma & reading](https://sparkling-nosy-shirt.glitch.me/week8/index.html)
 * Diandian [The social dilemma](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_8.html)
 * Marcos
-* Esther 
+* Esther [The Social Dilemma ](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_7.html)
 * Marcus 
 * Itunnu 
 * Samantha
