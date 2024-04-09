@@ -2,7 +2,7 @@
 #### post a link before 6pm Tuesday 4/9
 * Rabia  
 * Shogufa
-* Destiney 
+* Destiney [CSS animations/transitions](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week9/index.html)
 * Britney 
 * Michelle 
 * Dalvy
