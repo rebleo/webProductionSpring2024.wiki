@@ -8,7 +8,7 @@
 * Dalvy [Animations](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_9/Assignment_7.html)
 * Bryan 
 * Zhuoqun 
-* Diandian 
+* Diandian [Animation](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_9.html)
 * Esther 
 * Marcus [Animation](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_8.html)
 * Itunnu 
