@@ -12,4 +12,4 @@
 * Esther 
 * Marcus [Animation](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_8.html)
 * Itunnu 
-* Samantha
+* Samantha [Animation](https://fmundergrad.hunter.cuny.edu/~stokess/medp150/Assignment9.html)
