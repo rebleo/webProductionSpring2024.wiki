@@ -5,7 +5,7 @@
 * Destiney [CSS animations/transitions](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week9/index.html)
 * Britney 
 * Michelle 
-* Dalvy
+* Dalvy [Animations](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_9/Assignment_7.html)
 * Bryan 
 * Zhuoqun 
 * Diandian 
