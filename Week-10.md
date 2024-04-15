@@ -3,7 +3,7 @@
 * Rabia  
 * Shogufa
 * Destiney [CSS animations/transitions](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/week9/index.html)
-* Britney 
+* Britney [CSS Animations](https://britney-davila-webprogramming.glitch.me/Assignment_7.html)
 * Michelle 
 * Dalvy [Animations](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_9/Assignment_7.html)
 * Bryan [Animation test](https://bryani117.github.io/rookie-website/Assignment%209.html)
