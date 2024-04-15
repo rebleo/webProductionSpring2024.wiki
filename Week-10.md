@@ -9,7 +9,7 @@
 * Bryan [Animation test](https://bryani117.github.io/rookie-website/Assignment%209.html)
 * Zhuoqun 
 * Diandian [Animation](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_9.html)
-* Esther 
+* Esther [CSS Animation experiments](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_9.html)
 * Marcus [Animation](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_8.html)
 * Itunnu 
 * Samantha [Animation](https://fmundergrad.hunter.cuny.edu/~stokess/medp150/Assignment9.html)
