@@ -1,9 +1,8 @@
 Class participants:
 
 
-* rebecca!! 💬
+
 * Rabia [Home Page ](https://fmundergrad.hunter.cuny.edu/~afzalr/medp285/index.html) 🦢
-* Shogufa [Home Page](https://fishy-night-hardboard.glitch.me/index.html)
 * Destiney [Home Page](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/index.html)
 * Britney - [Screenshots of Home Page](https://drive.google.com/drive/folders/1x2tWWYLICUel_Y7nF7c7C97Z0Uu9pCpv?usp=drive_link)
   * [Britney's LIVE Glitch site xo xo rebecca](https://britney-davila-webprogramming.glitch.me/)
