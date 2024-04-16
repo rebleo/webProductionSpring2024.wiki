@@ -1,3 +1,4 @@
 #### JavaScript Tests:
 * Britney [JavaScript Test](https://britney-davila-webprogramming.glitch.me/Assignment_JS.html)
 * Bryan [Javascript test](https://bryani117.github.io/rookie-website/Assignment%2010.html)
+* Diandian [Javascript test](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_10.html)
