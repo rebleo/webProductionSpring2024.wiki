@@ -7,7 +7,7 @@
 * Michelle 
 * Dalvy [Animations](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Week_9/Assignment_7.html)
 * Bryan [Animation test](https://bryani117.github.io/rookie-website/Assignment%209.html)
-* Zhuoqun [Animation 🪐](https://sparkling-nosy-shirt.glitch.me
+* Zhuoqun [Animation 🪐](https://sparkling-nosy-shirt.glitch.me)
 * Diandian [Animation](https://fmundergrad.hunter.cuny.edu/~lind/medp285/Assignment_9.html)
 * Esther [CSS Animation experiments](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/Assignment_9.html)
 * Marcus [Animation](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/Assignment_8.html)
