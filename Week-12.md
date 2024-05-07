@@ -8,4 +8,4 @@ User Testing:
 * Diandian [user testing](https://fmundergrad.hunter.cuny.edu/~lind/medp285/final.html)
 * Esther 
 * Itunnu 
-* Samantha
+* Samantha - alien human store, local
