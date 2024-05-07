@@ -1,1 +1,12 @@
 User Testing:
+* Rabia
+* Destiney 
+* Britney
+* Michelle
+* Dalvy 
+* Bryan 
+* Zhuoqun
+* Diandian 
+* Esther 
+* Itunnu 
+* Samantha
