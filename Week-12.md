@@ -6,7 +6,7 @@ User Testing:
 * Dalvy 
 * Bryan 
 * Zhuoqun
-* Diandian 
+* Diandian [user testing](https://fmundergrad.hunter.cuny.edu/~lind/medp285/final.html)
 * Esther 
 * Itunnu 
 * Samantha
