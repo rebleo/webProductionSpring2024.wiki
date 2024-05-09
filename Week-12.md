@@ -4,7 +4,7 @@ User Testing:
 * Britney
 * Michelle
 * Dalvy [User Testing](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Final/index.html)
-* Bryan 
+* Bryan [User testing](https://bryani117.github.io/Proto/)
 * Diandian [user testing](https://fmundergrad.hunter.cuny.edu/~lind/medp285/final.html)
 * Esther [User Testing ](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/landing.html)
 * Itunnu 
