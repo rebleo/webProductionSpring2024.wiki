@@ -6,7 +6,7 @@ User Testing:
 * Dalvy [User Testing](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Final/index.html)
 * Bryan 
 * Diandian [user testing](https://fmundergrad.hunter.cuny.edu/~lind/medp285/final.html)
-* Esther 
+* Esther [User Testing ](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/landing.html)
 * Itunnu 
 * Samantha - alien human store, local
 * Marcus [User Testing](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/final.html)
