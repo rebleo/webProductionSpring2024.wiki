@@ -8,5 +8,5 @@ User Testing:
 * Diandian [user testing](https://fmundergrad.hunter.cuny.edu/~lind/medp285/final.html)
 * Esther [User Testing ](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/landing.html)
 * Itunnu 
-* Samantha - alien human store, local
+* Samantha - [User Testing](https://traveling-sour-quasar.glitch.me/final.html)
 * Marcus [User Testing](https://fmundergrad.hunter.cuny.edu/~perezmw/medp285/final.html)
