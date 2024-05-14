@@ -1,6 +1,6 @@
 please post a link to your final project by your name below:
 * Rabia
-* Destiney
+* Destiney [Final](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/final/index.html)
 * Britney 
 * Michelle
 * Dalvy 
