@@ -5,7 +5,7 @@ please post a link to your final project by your name below:
 * Michelle
 * Dalvy [Final](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Final/index.html)
 * Bryan 
-* Diandian 
+* Diandian [final](https://fmundergrad.hunter.cuny.edu/~lind/medp285/final.html)
 * Esther [Final](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/01landing.html)
 * Marcus 
 * Itunnu 
