@@ -3,7 +3,7 @@ please post a link to your final project by your name below:
 * Destiney [Final](https://fmundergrad.hunter.cuny.edu/~blaked/medp285/final/index.html)
 * Britney [Final](https://finalproject-webprod.glitch.me/)
 * Michelle
-* Dalvy 
+* Dalvy [Final](https://fmundergrad.hunter.cuny.edu/~gutierrezd/Final/index.html)
 * Bryan 
 * Diandian 
 * Esther [Final](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/01landing.html)
