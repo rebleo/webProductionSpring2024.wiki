@@ -8,5 +8,5 @@ please post a link to your final project by your name below:
 * Diandian [final](https://fmundergrad.hunter.cuny.edu/~lind/medp285/final.html)
 * Esther [Final](https://fmundergrad.hunter.cuny.edu/~omololae/medp285/01landing.html)
 * Marcus 
-* Itunnu 
+* Itunnu [Final](https://itunnusmedp285.netlify.app/final)
 * Samantha 
